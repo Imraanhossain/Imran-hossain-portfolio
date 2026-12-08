@@ -1,2 +1,2 @@
 # Imran-hossain-portfolio
-Textile Foreign Trade Specialist professional resume portfolio of Imran Hossain
+Textile Foreign Trade Manager professional resume portfolio of Imran Hossain
